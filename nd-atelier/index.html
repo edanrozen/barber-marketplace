@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ND ATELIER — Handcrafted leather bags</title>
+  <meta name="description" content="ND ATELIER — small handcrafted leather bags, made one at a time.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span></button>
+    <a href="#/" class="logo"><img src="assets/img/logo.png" alt="ND ATELIER"></a>
+    <span class="topbar-spacer"></span>
+  </header>
+
+  <div class="scrim" id="scrim"></div>
+
+  <nav class="sidebar" id="sidebar" aria-label="Main">
+    <a href="#/" class="logo"><img src="assets/img/logo.png" alt="ND ATELIER"></a>
+    <ul class="nav">
+      <li><a href="#/custom" data-route="custom">Custom</a></li>
+      <li class="has-sub">
+        <a href="#/lessentiel" data-route="lessentiel">L’essentiel</a>
+        <ul class="sub" id="subNav"></ul>
+      </li>
+      <li><a href="#/shop" data-route="shop">Shop all</a></li>
+    </ul>
+    <div class="side-foot">
+      <a href="#" id="igLink" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" id="waLink" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </nav>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> ND ATELIER</div>
+    <div id="payNote"></div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "brand": "ND ATELIER",
+  "tagline": "Handcrafted leather bags, made one at a time.",
+  "currency": "₪",
+  "whatsapp": "972500000000",
+  "bitPhone": "050-000-0000",
+  "instagram": "https://www.instagram.com/",
+  "email": "hello@example.com",
+  "payment_note": "Payment is made via Bit. After you send your order we'll reply with the details.",
+  "custom": {
+    "intro": "Every ND Atelier bag is cut and sewn by hand. Want something that's only yours? Choose the leather, colour and lining and we'll make it to order.",
+    "shapes": [
+      "L'essentiel (double handle)",
+      "Mini crossbody",
+      "Envelope clutch",
+      "Something else — tell us"
+    ],
+    "leathers": [
+      "Smooth leather",
+      "Crackle leather",
+      "Croc embossed",
+      "Python embossed",
+      "Metallic croc"
+    ],
+    "colors": [
+      "Mocha",
+      "Black",
+      "Burgundy",
+      "Navy",
+      "Teal",
+      "Rosé gold",
+      "Other — tell us"
+    ],
+    "linings": [
+      "Matching",
+      "Emerald",
+      "Red",
+      "Taupe",
+      "Pink"
+    ]
+  },
+  "hero": [
+    "assets/img/croc-lifestyle-shoulder.jpg",
+    "assets/img/croc-shoulder.jpg",
+    "assets/img/croc-lifestyle-hand.jpg"
+  ]
+}

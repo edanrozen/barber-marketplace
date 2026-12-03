@@ -1,0 +1,120 @@
+{
+  "drops": [
+    { "id": "drop-1", "title": "Drop 1", "cover": "assets/img/mocha-open.jpg", "note": "The first three." },
+    { "id": "drop-2", "title": "Drop 2", "cover": "assets/img/teal-python.jpg", "note": "Texture & depth." },
+    { "id": "drop-3", "title": "Drop 3", "cover": "assets/img/croc-shoulder.jpg", "note": "Rosé gold croc." },
+    { "id": "more", "title": "More", "cover": "assets/img/navy-crossbody.jpg", "note": "Crossbodies & clutches." }
+  ],
+  "products": [
+    {
+      "slug": "lessentiel-01-mocha",
+      "name": "L'essentiel 01",
+      "subtitle": "in Mocha Leather",
+      "price": 720,
+      "drop": "drop-1",
+      "images": ["assets/img/mocha-front.jpg", "assets/img/mocha-open.jpg"],
+      "description": "A soft, slouchy shoulder bag with two hand-rolled, hand-stitched handles that knot at the sides. Magnetic closure and suede lining.",
+      "details": ["Full-grain leather", "Suede lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-02-burgundy",
+      "name": "L'essentiel 02",
+      "subtitle": "in Burgundy Leather",
+      "price": 720,
+      "drop": "drop-1",
+      "images": ["assets/img/burgundy-front.jpg", "assets/img/burgundy-wrapped.jpg"],
+      "description": "The same easy silhouette in deep burgundy, with tonal stitching. Wear it on the shoulder or wrap the strap for a different look.",
+      "details": ["Full-grain leather", "Suede lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-03-black-emerald",
+      "name": "L'essentiel 03",
+      "subtitle": "in Black & Emerald",
+      "price": 760,
+      "drop": "drop-1",
+      "images": ["assets/img/black-emerald.jpg"],
+      "description": "Black leather outside, a flash of emerald green inside.",
+      "details": ["Full-grain leather", "Emerald suede lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-04-teal-python",
+      "name": "L'essentiel 04",
+      "subtitle": "in Teal Python",
+      "price": 980,
+      "drop": "drop-2",
+      "images": ["assets/img/teal-python.jpg"],
+      "description": "Python-embossed leather in a rich teal, with matching stitching and lining.",
+      "details": ["Python-embossed leather", "Suede lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-05-black-croc",
+      "name": "L'essentiel 05",
+      "subtitle": "in Black Croc",
+      "price": 940,
+      "drop": "drop-2",
+      "images": ["assets/img/black-croc.jpg"],
+      "description": "Glossy croc-embossed black leather with a bright red lining.",
+      "details": ["Croc-embossed leather", "Red suede lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-06-black-crackle",
+      "name": "L'essentiel 06",
+      "subtitle": "in Black Crackle",
+      "price": 760,
+      "drop": "drop-2",
+      "images": ["assets/img/black-crackle.jpg"],
+      "description": "Crackled, worn-in black leather with long double handles and a taupe lining.",
+      "details": ["Crackle leather", "Taupe lining", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "lessentiel-07-rose-gold-croc",
+      "name": "L'essentiel 07",
+      "subtitle": "in Rosé Gold Croc",
+      "price": 890,
+      "drop": "drop-3",
+      "images": ["assets/img/croc-shoulder.jpg", "assets/img/croc-lifestyle-shoulder.jpg", "assets/img/croc-lifestyle-hand.jpg"],
+      "description": "Metallic gold croc with hand-painted rosé stripes and a long single shoulder strap. Each piece is slightly different.",
+      "details": ["Metallic croc-embossed leather", "Long shoulder strap", "Magnetic snap closure", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "envelope-clutch-rose-gold-croc",
+      "name": "Envelope Clutch",
+      "subtitle": "in Rosé Gold Croc",
+      "price": 640,
+      "drop": "drop-3",
+      "images": ["assets/img/croc-clutch.jpg"],
+      "description": "A slim envelope clutch in the same rosé gold croc, with a hot-pink lining and two magnetic closures.",
+      "details": ["Metallic croc-embossed leather", "Pink leather lining", "Two magnetic closures", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "mini-crossbody-mocha",
+      "name": "Mini Crossbody",
+      "subtitle": "in Mocha Leather",
+      "price": 680,
+      "drop": "more",
+      "images": ["assets/img/mocha-crossbody.jpg"],
+      "description": "A small crossbody with a long, knotted strap — just enough room for your essentials.",
+      "details": ["Full-grain leather", "Long knotted strap", "Hand-stitched"],
+      "soldOut": false
+    },
+    {
+      "slug": "mini-crossbody-navy",
+      "name": "Mini Crossbody",
+      "subtitle": "in Navy Leather",
+      "price": 680,
+      "drop": "more",
+      "images": ["assets/img/navy-crossbody.jpg"],
+      "description": "The mini crossbody in washed navy leather.",
+      "details": ["Full-grain leather", "Long knotted strap", "Hand-stitched"],
+      "soldOut": false
+    }
+  ]
+}
